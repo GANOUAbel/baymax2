@@ -77,4 +77,4 @@ Copiez `.env.example` en `.env`. On peut notamment :
 - exiger le mot d'éveil : `BAYMAX_WAKE_WORD=Baymax` ;
 - changer de voix (`BAYMAX_TTS_SPEAKER=0` à `9`) ou la ralentir (`BAYMAX_TTS_SPEED=0.9`).
 
-> Baymax n'est pas un médecin. En cas d'urgence, appelez le 15 ou le 112.
+> Baymax n'est pas un médecin. En cas d'urgence appelez les urgences ou allez consulter. Ceci est juste une application de passe-temps.
